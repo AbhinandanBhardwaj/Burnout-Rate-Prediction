@@ -1,0 +1,22 @@
+{
+  "training_backend": "python-fallback",
+  "rmse": 0.1071,
+  "mae": 0.0856,
+  "r2": 0.684,
+  "feature_columns": [
+    "Designation",
+    "Resource Allocation",
+    "Mental Fatigue Score",
+    "Tenure_Days",
+    "Workload_Intensity"
+  ],
+  "feature_importance": {
+    "Designation": 0.256729,
+    "Resource Allocation": 0.288552,
+    "Mental Fatigue Score": 0.313218,
+    "Tenure_Days": 0.001466,
+    "Workload_Intensity": 0.140035
+  },
+  "training_rows": 18200,
+  "test_rows": 4550
+}
